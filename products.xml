@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products updated="2025-01-01T12:00:00Z">
+
+  <product>
+    <id>001</id>
+    <name>Charizard - Base Set</name>
+    <price>100.00</price>
+    <currency>EUR</currency>
+    <image>https://via.placeholder.com/300x300?text=Charizard</image>
+    <desc>Condizione: Near Mint. Iconica carta Base Set.</desc>
+    <rarity>Base</rarity>
+  </product>
+
+  <product>
+    <id>002</id>
+    <name>Blastoise - Base Set</name>
+    <price>85.00</price>
+    <currency>EUR</currency>
+    <image>https://via.placeholder.com/300x300?text=Blastoise</image>
+    <desc>Condizione: Excellent. Uno dei big 3 del Base Set.</desc>
+    <rarity>Base</rarity>
+  </product>
+
+  <product>
+    <id>003</id>
+    <name>Venusaur - Base Set</name>
+    <price>70.00</price>
+    <currency>EUR</currency>
+    <image>https://via.placeholder.com/300x300?text=Venusaur</image>
+    <desc>Condizione: Very Good. Storica carta del Base Set.</desc>
+    <rarity>Base</rarity>
+  </product>
+
+  <product>
+    <id>004</id>
+    <name>Mewtwo - Fossil</name>
+    <price>45.00</price>
+    <currency>EUR</currency>
+    <image>https://via.placeholder.com/300x300?text=Mewtwo</image>
+    <desc>Condizione: Near Mint. Un classico del set Fossil.</desc>
+    <rarity>Fossil</rarity>
+  </product>
+
+  <product>
+    <id>005</id>
+    <name>Lugia - Neo Genesis</name>
+    <price>120.00</price>
+    <currency>EUR</currency>
+    <image>https://via.placeholder.com/300x300?text=Lugia</image>
+    <desc>Condizione: Excellent. Carta molto ricercata.</desc>
+    <rarity>Neo</rarity>
+  </product>
+
+</products>
